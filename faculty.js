@@ -85,6 +85,20 @@ window.FACULTY = [
   },
   {
     "category": "兼任",
+    "name": "郭章淵",
+    "title": "副教授",
+    "bio": "彰師大工業教育博士、逢甲建築都市計畫碩士；建築教育、永續及空間設計、光熱環境、量化統計。",
+    "url": "https://arch.cyut.edu.tw/p/406-1035-13389,r887.php?Lang=zh-tw"
+  },
+  {
+    "category": "兼任",
+    "name": "沈永堂",
+    "title": "副教授",
+    "bio": "",
+    "url": "https://arch.cyut.edu.tw/p/406-1035-13386,r887.php?Lang=zh-tw"
+  },
+  {
+    "category": "兼任",
     "name": "王兆稑",
     "title": "講師",
     "bio": "淡江國際企業碩士；官網未列專長。",

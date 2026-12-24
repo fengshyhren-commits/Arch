@@ -11,6 +11,8 @@ window.FACULTY_AVATARS = {
   "李皇良": "assets/teachers/10.webp",
   "陳鼎岳": "assets/teachers/11.webp",
   "吳昱洲": "assets/teachers/12.webp",
+  "郭章淵": "assets/teachers/13.webp",
+  "沈永堂": "assets/teachers/14.webp",
   "王兆稑": "assets/teachers/15.webp",
   "王福君": "assets/teachers/16.webp",
   "李仁智": "assets/teachers/17.webp",

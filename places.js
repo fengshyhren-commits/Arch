@@ -45,7 +45,7 @@ function studio() {
 }
 function people() {
   const q = st.q.trim().toLowerCase(), r = window.FACULTY.filter(f => !q || (f.name + f.title + f.bio).toLowerCase().includes(q));
-  return ['專任', '專案', '兼任'].map(g => { const m = r.filter(f => f.category === g); return m.length ? `<h3 class="ph">${g}教師 <small>${m.length} 位</small></h3><div class="fac">${m.map(f => `<details><summary><img src="${esc(window.FACULTY_AVATARS[f.name])}" alt="" loading="lazy" width="64" height="64"><span><b>${esc(f.name)}</b><small>${esc(f.title)}</small></span></summary><p>${esc(f.bio)}</p><p>${A('官方個人頁', f.url)}</p></details>`).join('')}</div>` : ''; }).join('') || '<p class="pn">找不到符合的老師，換個關鍵字試試。</p>';
+  return ['專任', '專案', '兼任'].map(g => { const m = r.filter(f => f.category === g); return m.length ? `<h3 class="ph">${g}教師 <small>${m.length} 位</small></h3><div class="fac">${m.map(f => `<details><summary><img src="${esc(window.FACULTY_AVATARS[f.name])}" alt="" loading="lazy" width="64" height="64"><span><b>${esc(f.name)}</b><small>${esc(f.title)}</small></span></summary>${f.bio ? `<p>${esc(f.bio)}</p>` : ''}<p>${A('官方個人頁', f.url)}</p></details>`).join('')}</div>` : ''; }).join('') || '<p class="pn">找不到符合的老師，換個關鍵字試試。</p>';
 }
 const plaza = () => `<input id="fq" type="search" placeholder="找老師或專長，例如：照明、BIM、文化資產" aria-label="找老師或專長" value="${esc(st.q)}" autocomplete="off"><div id="fl">${people()}</div><p class="pn">肖像為卡通示意。當年度聘任、開課與指導請依系所公告。${A('師資介紹', W + 'p/412-1035-1371.php?Lang=zh-tw')}</p>`;
 const gate = () => `<p class="pm">從都市、建築到室內，探索人怎麼生活在環境裡。</p>
