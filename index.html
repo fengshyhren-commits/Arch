@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>朝陽建築系互動課程地圖</title>
+<meta name="claude:search" content="朝陽建築系暨研究所的互動課程地圖，涵蓋建築組、室設組、研究所與博士班共 135 門課。可在平面課程地圖與 3D 卡通島嶼「朝陽不夜城」之間切換：選職業類組或 AI 能力，對應課程會亮起；可逐學期播放、搜尋課程或職位、收藏想修的課。3D 模式中一個學期是一棟建築、一門課是一間教室，可以走進去看牆上的課程資料與專屬道具，由卡通同學帶路。島上還有作品展演碼頭（學生得獎作品與歷年榮譽）、工作室（設備與教室照片）、共學廣場（師資介紹）與啟航港（系所介紹）。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="map">
+<header class="top">
+  <h1>朝陽建築系暨研究所<br class="br">課程地圖</h1>
+  <div class="modes" role="group" aria-label="切換模式">
+    <button id="m-map" data-mode="map" aria-pressed="true">課程地圖</button>
+    <button id="m-isle" data-mode="island" aria-pressed="false">3D朝陽不夜城</button>
+  </div>
+  <div class="find">
+    <input id="q" type="search" placeholder="找課程或職位，例如：照明、工地主任" aria-label="找課程或職位" autocomplete="off">
+    <div class="pop" id="hits" hidden></div>
+  </div>
+  <button class="tbtn" id="placeBtn">逛逛系上</button>
+  <button class="tbtn" id="mineBtn">★ 我的課表 <b id="mineN">0</b></button>
+</header>
+
+<div class="stage" id="stage">
+  <section id="isle" class="isle" aria-label="3D朝陽不夜城" hidden></section>
+
+  <div class="bar" id="bar">
+    <nav class="progs" id="progs" aria-label="學籍"></nav>
+    <div class="cars" id="cars" role="group" aria-label="職業類組"></div>
+    <div class="abil">
+      <button class="cbtn" id="abBtn" aria-expanded="false" aria-controls="abPop">AI 能力<span id="abNow"></span></button>
+      <div class="pop" id="abPop" hidden></div>
+    </div>
+    <p class="status" id="status" aria-live="polite"></p>
+  </div>
+
+  <div class="steps" id="steps" role="group" aria-label="學期"></div>
+
+  <main class="body">
+    <section id="mapview" aria-label="課程地圖">
+      <div class="legend" id="legend"></div>
+      <div class="scroll" id="scr"><div id="map"></div></div>
+      <div class="deck" id="deck"></div>
+    </section>
+    <aside class="card" id="card" aria-live="polite"></aside>
+  </main>
+</div>
+
+<dialog id="mine" aria-labelledby="mineH"></dialog>
+<dialog id="place" aria-labelledby="placeH"></dialog>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
