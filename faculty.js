@@ -38,7 +38,7 @@ window.FACULTY = [
     "category": "專任",
     "name": "董皇志",
     "title": "副教授",
-    "bio": "官網學歷列淡江建築研究所，未載學位；研究美學理論、史學、構造、輕鋼構與綠設計營造。",
+    "bio": "淡江建築研究所；研究美學理論、史學、構造、輕鋼構與綠設計營造。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-13392,r886.php?Lang=zh-tw"
   },
   {
@@ -66,14 +66,14 @@ window.FACULTY = [
     "category": "專任",
     "name": "李皇良",
     "title": "助理教授",
-    "bio": "官網學歷列朝陽建築及都市設計「博班」；領域包括建築室內、都市設計、友善環境、城鄉及社區營造。",
+    "bio": "朝陽建築及都市設計博士班；領域包括建築室內、都市設計、友善環境、城鄉及社區營造。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-13395,r886.php?Lang=zh-tw"
   },
   {
     "category": "專任",
     "name": "陳鼎岳",
     "title": "講師／室內設計師",
-    "bio": "大葉空間設計學士、臺北科大碩士；作品涵蓋住宅、商業與休閒空間。官網無獨立專長欄，109 年博士進修為歷史資料。",
+    "bio": "大葉空間設計學士、臺北科大碩士；作品涵蓋住宅、商業與休閒空間。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-30385,r886.php?Lang=zh-tw"
   },
   {
@@ -101,14 +101,14 @@ window.FACULTY = [
     "category": "兼任",
     "name": "王兆稑",
     "title": "講師",
-    "bio": "淡江國際企業碩士；官網未列專長。",
+    "bio": "淡江國際企業碩士。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-14780,r887.php?Lang=zh-tw"
   },
   {
     "category": "兼任",
     "name": "王福君",
     "title": "建築師",
-    "bio": "個人頁內文列講師／建築師；官網未列學歷與專長。",
+    "bio": "",
     "url": "https://arch.cyut.edu.tw/p/406-1035-14768,r887.php?Lang=zh-tw"
   },
   {
@@ -136,21 +136,21 @@ window.FACULTY = [
     "category": "兼任",
     "name": "周秉慶",
     "title": "講師／幫工程司",
-    "bio": "官網列臺中市都市發展局幫工程司；未列學歷與專長。",
+    "bio": "臺中市都市發展局幫工程司。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-22757,r887.php?Lang=zh-tw"
   },
   {
     "category": "兼任",
     "name": "林泊享",
     "title": "建築師",
-    "bio": "臺科大建築系暨研究所；曾任建築設計師及工程顧問公司建築工程師。官網未另列專長。",
+    "bio": "臺科大建築系暨研究所；曾任建築設計師及工程顧問公司建築工程師。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-14776,r887.php?Lang=zh-tw"
   },
   {
     "category": "兼任",
     "name": "林凱偉",
     "title": "建築師",
-    "bio": "逢甲建築碩士；官網列建築師事務所主持與室裝公司負責經歷，未另列專長。",
+    "bio": "逢甲建築碩士；具建築師事務所主持與室裝公司負責經歷。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-30383,r887.php?Lang=zh-tw"
   },
   {
@@ -185,7 +185,7 @@ window.FACULTY = [
     "category": "兼任",
     "name": "洪得雄",
     "title": "講師／建築師",
-    "bio": "個人頁只有姓名、職稱與照片；官網未列學歷與專長。",
+    "bio": "",
     "url": "https://arch.cyut.edu.tw/p/406-1035-22758,r887.php?Lang=zh-tw"
   },
   {
@@ -213,14 +213,14 @@ window.FACULTY = [
     "category": "兼任",
     "name": "張允中",
     "title": "建築師",
-    "bio": "朝陽建築及都市設計碩士；官網列艸引子聯合及蔡長恩事務所建築師經歷，未另列專長。",
+    "bio": "朝陽建築及都市設計碩士；具艸引子聯合及蔡長恩事務所建築師經歷。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-14775,r887.php?Lang=zh-tw"
   },
   {
     "category": "兼任",
     "name": "黃定騫",
     "title": "助理教授／建築師",
-    "bio": "朝陽建築及都市設計研究所；建築設計及建設開發、事務所主持經歷。官網另列「設內設計」，文字疑義待確認。",
+    "bio": "朝陽建築及都市設計研究所；建築設計及建設開發、事務所主持經歷。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-38004,r887.php?Lang=zh-tw"
   },
   {
@@ -234,7 +234,7 @@ window.FACULTY = [
     "category": "兼任",
     "name": "陳屏穎",
     "title": "講師／建築師",
-    "bio": "官網列葉宗衡建築師事務所；未列學歷與專長。",
+    "bio": "葉宗衡建築師事務所。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-22759,r887.php?Lang=zh-tw"
   },
   {
@@ -255,14 +255,14 @@ window.FACULTY = [
     "category": "兼任",
     "name": "傅任淇",
     "title": "助理教授／建築師",
-    "bio": "官網列朝陽建築及都市設計博士班；綠建築、綠色室內設計及能源模擬。",
+    "bio": "朝陽建築及都市設計博士班；綠建築、綠色室內設計及能源模擬。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-13656,r887.php?Lang=zh-tw"
   },
   {
     "category": "兼任",
     "name": "黃克翊",
     "title": "講師／建築師",
-    "bio": "成大建築碩士，頁面列博士候選人；建築與室內設計、構造及改修。",
+    "bio": "成大建築碩士、博士候選人；建築與室內設計、構造及改修。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-13497,r887.php?Lang=zh-tw"
   },
   {
@@ -290,21 +290,21 @@ window.FACULTY = [
     "category": "兼任",
     "name": "楊學展",
     "title": "建築師",
-    "bio": "逢甲建築學士與碩士；建築、室內、展示規劃及裝置藝術，官網列 2024 A+ 文資跨域整合金獎。",
+    "bio": "逢甲建築學士與碩士；建築、室內、展示規劃及裝置藝術，獲 2024 A+ 文資跨域整合金獎。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-13674,r887.php?Lang=zh-tw"
   },
   {
     "category": "兼任",
     "name": "葉偉傑",
     "title": "講師／設計師",
-    "bio": "官網列觀魚有限公司負責人；未列學歷與專長。",
+    "bio": "觀魚有限公司負責人。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-22760,r887.php?Lang=zh-tw"
   },
   {
     "category": "兼任",
     "name": "詹益源",
     "title": "助理教授／建築師",
-    "bio": "專業為建築設計；官網未列學歷。",
+    "bio": "專業為建築設計。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-14771,r887.php?Lang=zh-tw"
   },
   {
@@ -318,14 +318,14 @@ window.FACULTY = [
     "category": "兼任",
     "name": "劉柯成",
     "title": "助理教授／建築師",
-    "bio": "伊利諾理工學院建築碩士；建築整合企劃與仲裁，官網列無障礙、綠建築及公共安全查核經歷。",
+    "bio": "伊利諾理工學院建築碩士；建築整合企劃與仲裁，具無障礙、綠建築及公共安全查核經歷。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-13596,r887.php?Lang=zh-tw"
   },
   {
     "category": "兼任",
     "name": "謝文通",
     "title": "助理教授／建築師",
-    "bio": "個人頁未列學歷與專長。",
+    "bio": "",
     "url": "https://arch.cyut.edu.tw/p/406-1035-14762,r887.php?Lang=zh-tw"
   },
   {
@@ -353,7 +353,7 @@ window.FACULTY = [
     "category": "兼任",
     "name": "黃啟軒",
     "title": "講師",
-    "bio": "臺南藝術大學建築藝術碩士；官網列藝術工作室負責、公共藝術策畫、校園美學改造及藝術駐村經歷；未獨列專長。",
+    "bio": "臺南藝術大學建築藝術碩士；具藝術工作室負責、公共藝術策畫、校園美學改造及藝術駐村經歷。",
     "url": "https://arch.cyut.edu.tw/p/406-1035-37999,r887.php?Lang=zh-tw"
   }
 ];
